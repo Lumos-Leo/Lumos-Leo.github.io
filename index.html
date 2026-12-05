@@ -12,24 +12,25 @@
     <section id="about">
       <div class="intro">
         <div class="portrait-wrap">
-          <img class="portrait" src="assets/bio.png" alt="Ao Li">
+          <img class="portrait" src="assets/bio.png" width="272" height="350" alt="Ao Li">
         </div>
         <div class="intro-text">
           <h1>Ao Li <span>(李骜)</span><a id="top"></a></h1>
           <p>
-            I am currently a Lecturer at the College of Computer and Information Science, Chongqing
-            Normal University (CQNU). My research focuses on low-level vision and efficient vision models,
-            with a particular emphasis on image super-resolution. I am also interested in exploring
-            how generative models and large multimodal models can contribute to this area.
+            I'm a lecturer at the College of Computer and Information Science, Chongqing Normal
+            University (CQNU). I work on low-level vision and efficient vision models, with a focus
+            on image super-resolution. I'm also interested in exploring what generative and large
+            multimodal models can bring to low-level vision.
           </p>
           <p>
-            Before joining CQNU, I received my Ph.D. degree from the University
-            of Electronic Science and Technology of China (UESTC) in 2026, where I was jointly supervised by
+            I earned my Ph.D. at the University of Electronic Science and Technology of China
+            (UESTC) in 2026, advised by
             <a href="https://scholar.google.com/citations?user=61LOyWUAAAAJ&hl=en">Prof. Le Zhang</a>
             and <a href="https://scholar.google.com/citations?user=C7iZbYMAAAAJ&hl=en">Prof. Ce Zhu</a>.
-            I received my M.Eng. degree from Chongqing University of Posts and Telecommunications in
-            2020 and my B.Eng. degree from Chongqing University in 2017. Prior to my doctoral studies,
-            I worked as a researcher at Sinovatio in 2021 and as a research assistant at UESTC in 2022.
+            Before my Ph.D., I worked as a researcher at Sinovatio in 2021 and as a research
+            assistant at UESTC in 2022.
+            I earned my M.Eng. at Chongqing University of Posts and Telecommunications in 2020
+            and my B.Eng. at Chongqing University in 2017.
           </p>
           <p class="contact-line">
             Email: <a href="mailto:aoli.cq95@gmail.com">aoli.cq95@gmail.com</a>
@@ -39,79 +40,124 @@
             <a href="https://scholar.google.com/citations?hl=en&user=rMnQ-u0AAAAJ">Google Scholar</a>
           </p>
           <p class="collaboration-note">
-            <strong>Open to collaboration</strong>
-            Please feel free to contact me to discuss research ideas and potential projects.
+            I'm happy to hear from you about research ideas and potential collaborations.
           </p>
         </div>
       </div>
     </section>
 
-    <hr>
-
-    <section id="preprints">
-      <h2>Preprints</h2>
-      <ol class="pub-list">
-        <li data-title="Rarity-Aware Discrete Diffusion with Spatially Consistent Decoding for Photo-Realistic Image Super-Resolution">
-          <p class="paper-title">Rarity-Aware Discrete Diffusion with Spatially Consistent Decoding for Photo-Realistic Image Super-Resolution</p>
-          <p><strong>Ao Li</strong>, Yapeng Du, Yi Xin, Lei Zhu, Le Zhang, Guangtao Zhai, Ce Zhu, Xiaohong Liu</p>
-          <p><em>arXiv preprint</em>, 2026. <span class="paper-actions"><a class="paper-link pdf" href="https://arxiv.org/pdf/2607.17612">PDF</a></span></p>
-        </li>
-        <li data-title="Deep unfolding network for hyperspectral image super-resolution with automatic exposure correction">
-          <p class="paper-title">Deep unfolding network for hyperspectral image super-resolution with automatic exposure correction</p>
-          <p>Yuan Fang, Yipeng Liu, Jie Chen, Zhen Long, <strong>Ao Li</strong>, Chong-Yung Chi, Ce Zhu</p>
-          <p><em>arXiv preprint</em>, 2024. <span class="paper-actions"><a class="paper-link pdf" href="https://arxiv.org/pdf/2403.09096">PDF</a></span></p>
-        </li>
-        <li data-title="PASTA: Towards Flexible and Efficient HDR Imaging Via Progressively Aggregated Spatio-Temporal Alignment">
-          <p class="paper-title">PASTA: Towards Flexible and Efficient HDR Imaging Via Progressively Aggregated Spatio-Temporal Alignment</p>
-          <p>Xiaoning Liu, <strong>Ao Li</strong>, Zongwei Wu, Yapeng Du, Le Zhang, Yulun Zhang, Radu Timofte, Ce Zhu</p>
-          <p><em>arXiv preprint</em>, 2024. <span class="paper-actions"><a class="paper-link pdf" href="https://arxiv.org/pdf/2403.10376">PDF</a></span></p>
-        </li>
-      </ol>
-    </section>
-
-    <hr>
-
     <section id="publications">
-      <h2>Publications</h2>
+      <h2>Selected Publications</h2>
+      <div class="selected-papers">
+        <article class="featured-paper">
+          <figure class="paper-figure">
+            <a class="figure-pair" href="assets/drnet-comparison.png" aria-label="View the full DRNet comparison" title="View the full DRNet comparison">
+              <img src="assets/drnet-hazy.png" alt="Rear of a car in a hazy scene">
+              <img src="assets/drnet-dehazed.png" alt="The same car after dehazing with DRNet">
+            </a>
+            <figcaption>Hazy input / DRNet</figcaption>
+          </figure>
+          <div>
+            <p class="paper-venue">TMM <span>2026</span></p>
+            <h3>DRNet: All-in-One Image Restoration via Prior-Guided Dynamic Reparameterization</h3>
+            <p class="paper-authors"><strong>Ao Li</strong>, Xiaoning Liu, Sheng Li, Yapeng Du, Zhen Long, Lei Luo, Le Zhang, Ce Zhu</p>
+            <p class="paper-description">A single network for multiple restoration tasks, including dehazing, denoising, and deraining.</p>
+            <p class="paper-actions"><a class="paper-link pdf" href="https://arxiv.org/pdf/2605.08627">PDF</a><a class="paper-link code" href="https://github.com/AVC2-UESTC/DRNet-AiO">Code</a></p>
+          </div>
+        </article>
+        <article class="featured-paper">
+          <figure class="paper-figure">
+            <a class="figure-pair" href="assets/quant-comparison.png" aria-label="View the full quantization comparison" title="View the full quantization comparison">
+              <img src="assets/quant-ptq4sr.png" alt="Building window grid reconstructed with PTQ4SR">
+              <img src="assets/quant-fgo.png" alt="The same window grid reconstructed with frequency-guided quantization">
+            </a>
+            <figcaption>4-bit: PTQ4SR / Ours</figcaption>
+          </figure>
+          <div>
+            <p class="paper-venue">TPAMI <span>2025</span></p>
+            <h3>Exploring Frequency-Inspired Optimization in Transformer for Efficient Single Image Super-Resolution</h3>
+            <p class="paper-authors"><strong>Ao Li</strong>, Le Zhang, Yun Liu, Ce Zhu</p>
+            <p class="paper-description">Frequency-guided quantization for more efficient image super-resolution.</p>
+            <p class="paper-actions"><a class="paper-link pdf" href="https://arxiv.org/pdf/2308.05022">PDF</a><a class="paper-link code" href="https://github.com/AVC2-UESTC/Frequency-Inspired-Optimization-for-EfficientSR">Code</a></p>
+          </div>
+        </article>
+        <article class="featured-paper">
+          <figure class="paper-figure">
+            <a class="taxonomy" href="assets/survey-taxonomy.png" title="View the full super-resolution taxonomy">
+              <span class="taxonomy-root">Super-resolution</span>
+              <span class="taxonomy-branches">
+                <span>Single image</span>
+                <span>Video</span>
+                <span>Stereo</span>
+                <span>Light field</span>
+              </span>
+            </a>
+            <figcaption>Super-resolution taxonomy</figcaption>
+          </figure>
+          <div>
+            <p class="paper-venue">Proceedings of the IEEE <span>2025</span></p>
+            <h3>Deep-Learning-Empowered Super Resolution: A Comprehensive Survey and Future Prospects</h3>
+            <p class="paper-authors">Le Zhang, <strong>Ao Li</strong>, Qibin Hou, Ce Zhu, Yonina C. Eldar</p>
+            <p class="paper-description">A survey of image, video, stereo, and light-field super-resolution, spanning regression and generative methods.</p>
+            <p class="paper-actions"><a class="paper-link pdf" href="https://arxiv.org/pdf/2509.22692">PDF</a><a class="paper-link code" href="https://github.com/AVC2-UESTC/Holistic-Super-Resolution-Review">Resources</a></p>
+          </div>
+        </article>
+        <article class="featured-paper">
+          <figure class="paper-figure">
+            <a class="figure-pair" href="assets/mobile-comparison.png" aria-label="View the full MobileIE comparison" title="View the full MobileIE comparison">
+              <img src="assets/mobile-input.png" alt="Kitchen scene in low light">
+              <img src="assets/mobile-output.png" alt="The same scene after enhancement with MobileIE">
+            </a>
+            <figcaption>Low-light input / MobileIE</figcaption>
+          </figure>
+          <div>
+            <p class="paper-venue">ICCV <span>2025</span></p>
+            <h3>MobileIE: An Extremely Lightweight and Effective ConvNet for Real-Time Image Enhancement on Mobile Devices</h3>
+            <p class="paper-authors">Hailong Yan, <strong>Ao Li</strong>, Xiangtao Zhang, Zhe Liu, Zenglin Shi, Ce Zhu, Le Zhang</p>
+            <p class="paper-description">A compact network designed for real-time image enhancement on mobile devices.</p>
+            <p class="paper-actions"><a class="paper-link pdf" href="https://arxiv.org/pdf/2507.01838">PDF</a><a class="paper-link code" href="https://github.com/AVC2-UESTC/MobileIE">Code</a></p>
+          </div>
+        </article>
+        <article class="featured-paper">
+          <figure class="paper-figure">
+            <a class="figure-pair" href="assets/craft-comparison.png" aria-label="View the full CRAFT comparison" title="View the full CRAFT comparison">
+              <img src="assets/craft-input.png" alt="Building texture after bicubic upsampling">
+              <img src="assets/craft-result.png" alt="The same detail reconstructed by CRAFT">
+            </a>
+            <figcaption>Bicubic / CRAFT</figcaption>
+          </figure>
+          <div>
+            <p class="paper-venue">ICCV <span>2023</span></p>
+            <h3>Feature Modulation Transformer: Cross-Refinement of Global Representation via High-Frequency Prior for Image Super-Resolution</h3>
+            <p class="paper-authors"><strong>Ao Li</strong>, Le Zhang, Yun Liu, Ce Zhu</p>
+            <p class="paper-description">CRAFT uses local high-frequency details to refine the transformer's global representation.</p>
+            <p class="paper-actions"><a class="paper-link pdf" href="https://openaccess.thecvf.com/content/ICCV2023/papers/Li_Feature_Modulation_Transformer_Cross-Refinement_of_Global_Representation_via_High-Frequency_Prior_ICCV_2023_paper.pdf">PDF</a><a class="paper-link code" href="https://github.com/AVC2-UESTC/CRAFT-SR">Code</a></p>
+          </div>
+        </article>
+      </div>
 
-      <details class="year-block" open>
-        <summary><span>2026</span><em>2 publications</em></summary>
+      <details class="publication-archive">
+        <summary><span>More Publications</span></summary>
         <ol class="pub-list">
+          <li data-title="Rarity-Aware Discrete Diffusion with Spatially Consistent Decoding for Photo-Realistic Image Super-Resolution">
+            <p class="paper-title">Rarity-Aware Discrete Diffusion with Spatially Consistent Decoding for Photo-Realistic Image Super-Resolution</p>
+            <p><strong>Ao Li</strong>, Yapeng Du, Yi Xin, Le Zhang, Guangtao Zhai, Ce Zhu, Xiaohong Liu</p>
+            <p><em>AAAI Conference on Artificial Intelligence</em>, 2027 (accepted).</p>
+          </li>
           <li data-title="Real-Time Underwater Image Enhancement via Frequency-Guided Dual-Path Attention">
             <p class="paper-title">Real-Time Underwater Image Enhancement via Frequency-Guided Dual-Path Attention</p>
             <p>Leshen Zhang, <strong>Ao Li</strong>, Ce Zhu</p>
             <p><em>IEEE International Conference on Multimedia and Expo</em>, 2026. <span class="paper-actions"><a class="paper-link pdf" href="https://arxiv.org/pdf/2606.30314">PDF</a><a class="paper-link code" href="https://github.com/LethyZhang/FGDPA">Code</a></span></p>
           </li>
-          <li data-title="DRNet: All-in-One Image Restoration via Prior-Guided Dynamic Reparameterization">
-            <p class="paper-title">DRNet: All-in-One Image Restoration via Prior-Guided Dynamic Reparameterization</p>
-            <p><strong>Ao Li</strong>, Xiaoning Liu, Sheng Li, Yapeng Du, Zhen Long, Lei Luo, Le Zhang, Ce Zhu</p>
-            <p><em>IEEE Transactions on Multimedia</em>, 2026. <span class="paper-actions"><a class="paper-link pdf" href="https://arxiv.org/pdf/2605.08627">PDF</a><a class="paper-link code" href="https://github.com/AVC2-UESTC/DRNet-AiO">Code</a></span></p>
-          </li>
-        </ol>
-      </details>
-
-      <details class="year-block">
-        <summary><span>2025</span><em>7 publications</em></summary>
-        <ol class="pub-list">
           <li data-title="IdCo: Joint Identification and Contrastive Learning for Masked Face Recognition">
             <p class="paper-title">IdCo: Joint Identification and Contrastive Learning for Masked Face Recognition</p>
             <p>Qingtong Xu, Chao Zhang, <strong>Ao Li</strong>, Xiaoning Liu, Ce Zhu</p>
             <p><em>IEEE International Workshop on Multimedia Signal Processing</em>, 2025. <span class="paper-actions"><a class="paper-link pdf" href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11324221">PDF</a></span></p>
           </li>
-          <li data-title="Deep-Learning-Empowered Super-Resolution: A Comprehensive Survey and Future Prospects">
-            <p class="paper-title">Deep-Learning-Empowered Super-Resolution: A Comprehensive Survey and Future Prospects</p>
-            <p>Le Zhang, <strong>Ao Li</strong>, Qibin Hou, Ce Zhu, Yonina C. Eldar</p>
-            <p><em>Proceedings of the IEEE</em>, 2025. <span class="paper-actions"><a class="paper-link pdf" href="https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11197230">PDF</a><a class="paper-link code" href="https://github.com/AVC2-UESTC/Holistic-Super-Resolution-Review">Code</a></span></p>
-          </li>
           <li data-title="Towards Real Zero-Shot Camouflaged Object Segmentation without Camouflaged Annotations">
             <p class="paper-title">Towards Real Zero-Shot Camouflaged Object Segmentation without Camouflaged Annotations</p>
             <p>Cheng Lei, Jie Fan, Xinran Li, Tianzhu Xiang, <strong>Ao Li</strong>, Ce Zhu, Le Zhang</p>
             <p><em>IEEE Transactions on Pattern Analysis and Machine Intelligence</em>, 2025. <span class="paper-actions"><a class="paper-link pdf" href="https://arxiv.org/abs/2410.16953">PDF</a><a class="paper-link code" href="https://github.com/AVC2-UESTC/ZSCOS-CaMF">Code</a></span></p>
-          </li>
-          <li data-title="MobileIE: An Extremely Lightweight and Effective ConvNet for Real-Time Image Enhancement on Mobile Devices">
-            <p class="paper-title">MobileIE: An Extremely Lightweight and Effective ConvNet for Real-Time Image Enhancement on Mobile Devices</p>
-            <p>Hailong Yan, <strong>Ao Li</strong>, Xiangtao Zhang, Zhe Liu, Zenglin Shi, Ce Zhu, Le Zhang</p>
-            <p><em>International Conference on Computer Vision</em>, 2025. <span class="paper-actions"><a class="paper-link pdf" href="https://arxiv.org/abs/2507.01838">PDF</a><a class="paper-link code" href="https://github.com/AVC2-UESTC/MobileIE">Code</a></span></p>
           </li>
           <li data-title="Subspace Constraint and Contribution Estimation for Heterogeneous Federated Learning">
             <p class="paper-title">Subspace Constraint and Contribution Estimation for Heterogeneous Federated Learning</p>
@@ -123,26 +169,20 @@
             <p>Cheng Lei, <strong>Ao Li</strong>, Hu Yao, Ce Zhu, Le Zhang</p>
             <p><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition</em>, 2025. <span class="paper-actions"><a class="paper-link pdf" href="https://openaccess.thecvf.com/content/CVPR2025/papers/Lei_Rethinking_Token_Reduction_with_Parameter-Efficient_Fine-Tuning_in_ViT_for_Pixel-Level_CVPR_2025_paper.pdf">PDF</a><a class="paper-link code" href="https://github.com/AVC2-UESTC/DAR-TR-PEFT">Code</a></span></p>
           </li>
-          <li data-title="Exploring Frequency-Inspired Optimization in Transformer for Efficient Single Image Super-Resolution">
-            <p class="paper-title">Exploring Frequency-Inspired Optimization in Transformer for Efficient Single Image Super-Resolution</p>
-            <p><strong>Ao Li</strong>, Le Zhang, Yun Liu, Ce Zhu</p>
-            <p><em>IEEE Transactions on Pattern Analysis and Machine Intelligence</em>, 2025. <span class="paper-actions"><a class="paper-link pdf" href="https://arxiv.org/pdf/2308.05022">PDF</a><a class="paper-link code" href="https://github.com/AVC2-UESTC/Frequency-Inspired-Optimization-for-EfficientSR">Code</a></span></p>
-          </li>
-        </ol>
-      </details>
-
-      <details class="year-block">
-        <summary><span>Earlier Work</span><em>6 publications</em></summary>
-        <ol class="pub-list">
           <li data-title="NTIRE 2024 Challenge on Low Light Image Enhancement: Methods and Results">
             <p class="paper-title">NTIRE 2024 Challenge on Low Light Image Enhancement: Methods and Results</p>
             <p>Xiaoning Liu, Zongwei Wu, <strong>Ao Li</strong>, Florin-Alexandru Vasluianu, Yulun Zhang, Shuhang Gu, Le Zhang, Ce Zhu, Radu Timofte, et al.</p>
             <p><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops</em>, 2024. <span class="paper-actions"><a class="paper-link pdf" href="https://openaccess.thecvf.com/content/CVPR2024W/NTIRE/papers/Liu_NTIRE_2024_Challenge_on_Low_Light_Image_Enhancement_Methods_and_CVPRW_2024_paper.pdf">PDF</a></span></p>
           </li>
-          <li data-title="Feature Modulation Transformer: Cross-Refinement of Global Representation via High-Frequency Prior for Image Super-Resolution">
-            <p class="paper-title">Feature Modulation Transformer: Cross-Refinement of Global Representation via High-Frequency Prior for Image Super-Resolution</p>
-            <p><strong>Ao Li</strong>, Le Zhang, Yun Liu, Ce Zhu</p>
-            <p><em>International Conference on Computer Vision</em>, 2023. <span class="paper-actions"><a class="paper-link pdf" href="https://openaccess.thecvf.com/content/ICCV2023/papers/Li_Feature_Modulation_Transformer_Cross-Refinement_of_Global_Representation_via_High-Frequency_Prior_ICCV_2023_paper.pdf">PDF</a><a class="paper-link code" href="https://github.com/AVC2-UESTC/CRAFT-SR">Code</a></span></p>
+          <li data-title="Deep unfolding network for hyperspectral image super-resolution with automatic exposure correction">
+            <p class="paper-title">Deep unfolding network for hyperspectral image super-resolution with automatic exposure correction</p>
+            <p>Yuan Fang, Yipeng Liu, Jie Chen, Zhen Long, <strong>Ao Li</strong>, Chong-Yung Chi, Ce Zhu</p>
+            <p><em>arXiv preprint</em>, 2024. <span class="paper-actions"><a class="paper-link pdf" href="https://arxiv.org/pdf/2403.09096">PDF</a></span></p>
+          </li>
+          <li data-title="PASTA: Towards Flexible and Efficient HDR Imaging Via Progressively Aggregated Spatio-Temporal Alignment">
+            <p class="paper-title">PASTA: Towards Flexible and Efficient HDR Imaging Via Progressively Aggregated Spatio-Temporal Alignment</p>
+            <p>Xiaoning Liu, <strong>Ao Li</strong>, Zongwei Wu, Yapeng Du, Le Zhang, Yulun Zhang, Radu Timofte, Ce Zhu</p>
+            <p><em>arXiv preprint</em>, 2024. <span class="paper-actions"><a class="paper-link pdf" href="https://arxiv.org/pdf/2403.10376">PDF</a></span></p>
           </li>
           <li data-title="Soft transmission of 3D video for low power and low complexity scenario">
             <p class="paper-title">Soft transmission of 3D video for low power and low complexity scenario</p>
@@ -168,12 +208,10 @@
       </details>
     </section>
 
-    <hr>
-
     <section id="service">
       <h2>Reviewing Service</h2>
       <ul>
-        <li><strong>Journals:</strong> TPAMI, TIP, TMM, TCSVT, TNNLS, TBC, NN, Neurocomputing, JSTSP, TETCI.</li>
+        <li><strong>Journals:</strong> TPAMI, <abbr title="International Journal of Computer Vision">IJCV</abbr>, TIP, TMM, TCSVT, TNNLS, TBC, NN, Neurocomputing, JSTSP, TETCI.</li>
         <li><strong>Conferences:</strong> CVPR, ICCV, ICML, AAAI, ICME, ICASSP.</li>
       </ul>
     </section>
@@ -181,10 +219,9 @@
 
   <footer class="footer">
     <p class="footer-line">
-      <span class="footer-meta">Last updated: September 2026 · Ao Li</span>
+      <span class="footer-meta">Last updated: December 2026 · Ao Li</span>
       <img src="https://visitor-badge.laobi.icu/badge?page_id=Lumos-Leo.Lumos-Leo.github.io&left_text=Visitors&left_color=243b4a&right_color=8b1e3f" alt="Visitor counter">
     </p>
   </footer>
-  <!-- deployment refresh: 2026-07-05 retry -->
 </body>
 </html>
